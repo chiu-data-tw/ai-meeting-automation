@@ -76,6 +76,10 @@ JavaScript
 
 ![AI Meeting Automation Architecture](docs/architecture.png)
 
+### n8n Workflow
+
+![n8n Workflow](docs/workflow.png)
+
 ### Workflow Flow
 
 **1. Google Drive Trigger**
